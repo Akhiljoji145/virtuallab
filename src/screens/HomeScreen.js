@@ -46,10 +46,10 @@ const HomeScreen = ({ navigation }) => {
           <Text style={styles.title}>What do you want to learn today?</Text>
 
           <View style={styles.inputContainer}>
-            <Text style={styles.label}>ALGORITHM NAME</Text>
+            <Text style={styles.label}>ENTER A COMPUTER SCIENCE TOPIC</Text>
             <TextInput
               style={styles.input}
-              placeholder="e.g. Bubble Sort"
+              placeholder="e.g. Bubble Sort, SQL JOIN, Stack..."
               placeholderTextColor="rgba(255,255,255,0.4)"
               value={algorithm}
               onChangeText={setAlgorithm}
@@ -58,7 +58,7 @@ const HomeScreen = ({ navigation }) => {
           </View>
 
           <TouchableOpacity style={styles.button} onPress={handleStart}>
-            <Text style={styles.buttonText}>Visualize Algorithm</Text>
+            <Text style={styles.buttonText}>Visualize Topic</Text>
           </TouchableOpacity>
 
           <View style={styles.inputContainer}>
@@ -74,7 +74,7 @@ const HomeScreen = ({ navigation }) => {
           </View>
 
           <Text style={styles.hint}>
-            Try: "Bubble Sort", "Quick Sort", "Insertion Sort"
+            Try: "Bubble Sort", "SQL JOIN", "Stack", "Queue"
           </Text>
 
         </View>
